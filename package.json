@@ -1,0 +1,28 @@
+{
+  "name": "voyageai-website",
+  "version": "1.0.0",
+  "description": "Voyage AI Next.js website + protected admin panel",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4173",
+    "dev:fresh": "node scripts/clean-next.mjs && next dev -p 4173",
+    "clean": "node scripts/clean-next.mjs",
+    "build": "next build",
+    "start": "next start -p 4173",
+    "smoke:admin-auth": "node scripts/admin-auth-smoke.mjs",
+    "seed:admin-content": "node scripts/admin-seed-content.mjs"
+  },
+  "keywords": [
+    "voyageai",
+    "landing",
+    "admin-panel"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "next": "^15.4.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
